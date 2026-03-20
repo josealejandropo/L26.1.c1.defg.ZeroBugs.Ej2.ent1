@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercise Futbol</title>
+  </head>
+  <body>
+
+    <!-- Importamos la Clase Mayor -->
+    <script type="module">
+        import cEquipo from "./dist/controllers/Cl_cEquipo.js";
+            new cEquipo();
+    </script>
+
+    <!-- Creamos una Sección --> 
+        <section id="play" hidden>
+
+          <!-- Titulo de Donde Solicitan los Datos -->
+              <div>
+                  <h3 id="play_lblJuego">Partido</h3>
+              </div>
+
+          <!-- Input del Resultado de Partido -->
+              <div>
+                  <label> Resultado del Partido:
+                      <input type="number" id="play_inResultado" placeholder="1: Gano ó 0: Perdió">
+                  </label>
+              </div>
+          
+          <!-- Botones de Aceptar y Cancelar -->
+              <div>
+                  <button id="play_btCancelar"><strong>Cancelar</strong></button>
+                  <button id="play_btAceptar"><strong>Aceptar</strong></button>
+              </div>
+
+        </section>
+
+        <!-- Separación de los Datos que van a Solicitar Proximamente... -->
+          <hr>
+
+        <!-- Boton de Procesar Un Juego -->
+            <div style="margin-bottom: 20px;">
+                <button id="body_btProcesar1Juego"><strong>Procesar Un Partido</strong></button>
+            </div>
+
+        <!-- Reporte Solicitado -->
+            <div>
+                <strong>Porcentaje De Juegos Ganados:</strong> <span id="body_lblPorcentaje">0</span>%
+            </div>
+</html>
